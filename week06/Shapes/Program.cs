@@ -4,9 +4,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        // Notice that the list is a list of "Shape" objects. That means
-        // you can put any Shape objects in there, and also, any object where
-        // the class inherits from Shape
         List<Shape> shapes = new List<Shape>();
 
         Square s1 = new Square("Red", 3);
